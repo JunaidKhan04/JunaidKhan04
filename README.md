@@ -79,42 +79,119 @@ I have experience in data analytics, business intelligence, data annotation, and
 
 ## 🚀 Featured Projects
 
-<div align="center">
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  A selection of my work in data analytics, artificial intelligence, and Python development.
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 <a href="https://github.com/JunaidKhan04/PowerBI-Projects">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JunaidKhan04&repo=PowerBI-Projects&theme=transparent&hide_border=true&title_color=39D6A0&text_color=F5F5F0&icon_color=E9B65C"/>
+<img src="./assets/projects/powerbi-dashboard.png" width="100%" alt="Power BI Dashboard"/>
 </a>
+
+<h3 align="center">📊 Power BI Dashboard Collection</h3>
+
+<p align="center">
+Business intelligence dashboards and data visualizations covering retail analytics, advertising performance, search trends, and more.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Analysis-39D6A0?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/JunaidKhan04/PowerBI-Projects">Explore Project ↗</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/JunaidKhan04/FYP">
+<img src="./assets/projects/ai-calling-bot.png" width="100%" alt="AI Calling Bot"/>
+</a>
+
+<h3 align="center">🤖 AI Calling Bot</h3>
+
+<p align="center">
+A voice-based shopping mall information system that helps users retrieve product and store information through conversational interaction.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/JunaidKhan04/FYP">Explore Project ↗</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://github.com/JunaidKhan04/Dental-Chatbot">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JunaidKhan04&repo=Dental-Chatbot&theme=transparent&hide_border=true&title_color=39D6A0&text_color=F5F5F0&icon_color=E9B65C"/>
+<img src="./assets/projects/dental-chatbot.png" width="100%" alt="Dental Chatbot"/>
 </a>
+
+<h3 align="center">🦷 Dental Chatbot</h3>
+
+<p align="center">
+An interactive chatbot for dental information and appointment-related assistance, supporting voice and text interaction.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square"/>
+</p>
+
+<p align="center">
+<a href="https://github.com/JunaidKhan04/Dental-Chatbot">Explore Project ↗</a>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://github.com/JunaidKhan04/Pakistan-Cricket-Stats">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JunaidKhan04&repo=Pakistan-Cricket-Stats&theme=transparent&hide_border=true&title_color=39D6A0&text_color=F5F5F0&icon_color=E9B65C"/>
-</a>
-<a href="https://github.com/JunaidKhan04/Machine-Learning">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JunaidKhan04&repo=Machine-Learning&theme=transparent&hide_border=true&title_color=39D6A0&text_color=F5F5F0&icon_color=E9B65C"/>
+<img src="./assets/projects/cricket-chatbot.png" width="100%" alt="Pakistan Cricket Stats Chatbot"/>
 </a>
 
-</div>
+<h3 align="center">🏏 Pakistan Cricket Stats</h3>
 
-### More Projects
+<p align="center">
+A Python-based cricket statistics project exploring match and player data through cricket APIs and chatbot functionality.
+</p>
 
-**AI Calling Bot — Shopping Mall Information System**
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/APIs-438B8B?style=flat-square"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+</p>
 
-Voice-based mall information retrieval system using Python, Flask, MySQL, speech recognition, text-to-speech, and LLM integration.
+<p align="center">
+<a href="https://github.com/JunaidKhan04/Pakistan-Cricket-Stats">Explore Project ↗</a>
+</p>
 
-**Power BI Dashboard Collection**
+</td>
+</tr>
+</table>
 
-Business and data visualization projects covering search trends, advertising performance, retail analysis, and space missions.
+<p align="center">
+<a href="https://github.com/JunaidKhan04?tab=repositories">
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-171A1D?style=for-the-badge&logo=github&logoColor=39D6A0"/>
+</a>
+</p>
 
-**Dental Chatbot**
-
-A Streamlit-based chatbot supporting dental information and appointment-related interactions.
-
-**Pakistan Cricket Statistics**
-
-A Python project exploring cricket statistics through APIs.
-
----
 
 ## 📊 GitHub Analytics
 
