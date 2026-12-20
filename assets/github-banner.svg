@@ -1,62 +1,60 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07121d"/>
-      <stop offset="55%" stop-color="#0b1926"/>
-      <stop offset="100%" stop-color="#102b35"/>
+      <stop offset="0" stop-color="#171D1F"/>
+      <stop offset="0.55" stop-color="#202A29"/>
+      <stop offset="1" stop-color="#101918"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="0" stop-color="#35D6A0"/>
+      <stop offset="1" stop-color="#C6A66A"/>
     </linearGradient>
     <radialGradient id="glow">
-      <stop offset="0%" stop-color="#0d9488" stop-opacity=".25"/>
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+      <stop offset="0" stop-color="#35D6A0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#35D6A0" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.5" fill="#2dd4bf" opacity=".4"/>
+    <pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#B6D8C9" opacity=".16"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-  <circle cx="1050" cy="120" r="310" fill="url(#glow)"/>
-  <rect width="1200" height="360" fill="url(#dots)" opacity=".55"/>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#dots)"/>
+  <ellipse cx="1010" cy="150" rx="310" ry="250" fill="url(#glow)"/>
 
-  <g fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity=".45">
-    <path d="M850 40 L970 95 L1100 48 L1170 125"/>
-    <path d="M850 40 L890 190 L1030 235 L1100 48"/>
-    <path d="M890 190 L780 280 L960 320 L1030 235 L1170 125"/>
-    <path d="M1030 235 L1170 290"/>
-    <path d="M970 95 L1030 235"/>
+  <path d="M0 270 C190 225 300 310 480 267 S800 235 1200 270"
+        fill="none" stroke="#35D6A0" stroke-opacity=".5" stroke-width="2"/>
+  <path d="M0 284 C210 240 340 322 530 282 S850 252 1200 286"
+        fill="none" stroke="#C6A66A" stroke-opacity=".4" stroke-width="1.5"/>
+
+  <g stroke="#35D6A0" stroke-width="1.4" opacity=".55" fill="none">
+    <path d="M790 90 L895 55 L1000 105 L1100 55 L1150 145"/>
+    <path d="M790 90 L850 205 L1000 105 L1060 220 L1150 145"/>
+    <path d="M850 205 L950 265 L1060 220 L1160 265"/>
+    <path d="M895 55 L950 265"/>
   </g>
 
-  <g fill="#2dd4bf">
-    <circle cx="850" cy="40" r="4"/>
-    <circle cx="970" cy="95" r="5"/>
-    <circle cx="1100" cy="48" r="4"/>
-    <circle cx="1170" cy="125" r="4"/>
-    <circle cx="890" cy="190" r="5"/>
-    <circle cx="1030" cy="235" r="5"/>
-    <circle cx="780" cy="280" r="4"/>
-    <circle cx="960" cy="320" r="4"/>
-    <circle cx="1170" cy="290" r="4"/>
+  <g fill="#35D6A0">
+    <circle cx="790" cy="90" r="5"/>
+    <circle cx="895" cy="55" r="5"/>
+    <circle cx="1000" cy="105" r="6"/>
+    <circle cx="1100" cy="55" r="5"/>
+    <circle cx="1150" cy="145" r="5"/>
+    <circle cx="850" cy="205" r="5"/>
+    <circle cx="1060" cy="220" r="6"/>
+    <circle cx="950" cy="265" r="5"/>
+    <circle cx="1160" cy="265" r="5"/>
   </g>
 
-  <path d="M0 315 C220 270 320 355 520 315 S800 275 1200 320" fill="none" stroke="url(#accent)" stroke-width="2" opacity=".65"/>
-  <path d="M0 330 C220 285 320 370 520 330 S800 290 1200 335" fill="none" stroke="#2dd4bf" stroke-width="1" opacity=".2"/>
-
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="76" y="105" fill="#94a3b8" font-size="15" letter-spacing="5">DATA • TECHNOLOGY • INSIGHTS</text>
-
-    <text x="72" y="184" fill="#f8fafc" font-size="62" font-weight="700" letter-spacing="-1">MUHAMMAD</text>
-    <text x="72" y="253" fill="url(#accent)" font-size="62" font-weight="700" letter-spacing="-1">JUNAID</text>
-
-    <text x="77" y="294" fill="#cbd5e1" font-size="19" letter-spacing="2">DATA ANALYST  |  DATA SCIENCE GRADUATE</text>
-
-    <rect x="890" y="285" width="230" height="38" rx="19" fill="#0f766e" fill-opacity=".2" stroke="#2dd4bf" stroke-opacity=".5"/>
-    <text x="1005" y="309" text-anchor="middle" fill="#5eead4" font-size="13" letter-spacing="2">BUILD • ANALYZE • LEARN</text>
+  <g fill="#F3F1E9" font-family="Arial, Helvetica, sans-serif">
+    <text x="75" y="75" font-size="13" letter-spacing="5" fill="#A9C7BA">DATA · ANALYTICS · TECHNOLOGY</text>
+    <text x="72" y="151" font-size="54" font-weight="700">MUHAMMAD</text>
+    <text x="72" y="211" font-size="54" font-weight="700" fill="url(#accent)">JUNAID</text>
+    <text x="76" y="245" font-size="19" letter-spacing="1.5" fill="#D3D9D4">DATA ANALYST  |  DATA SCIENCE GRADUATE</text>
+    <text x="76" y="294" font-size="12" letter-spacing="3" fill="#35D6A0">BUILD · ANALYZE · LEARN</text>
   </g>
 
-  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="18" fill="none" stroke="#2dd4bf" stroke-opacity=".22"/>
+  <rect x="2" y="2" width="1196" height="316" rx="21"
+        fill="none" stroke="#35D6A0" stroke-opacity=".28" stroke-width="2"/>
 </svg>
