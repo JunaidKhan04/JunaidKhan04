@@ -139,7 +139,19 @@ A Python project exploring cricket statistics through APIs.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/JunaidKhan04/JunaidKhan04/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img
+  src="./profile-3d-contrib/profile-green-animate.svg"
+  width="100%"
+  alt="3D GitHub Contribution Calendar"
+/>
+
+<br/>
+
+<img
+  src="https://raw.githubusercontent.com/JunaidKhan04/JunaidKhan04/output/github-contribution-grid-snake.svg"
+  width="100%"
+  alt="Animated GitHub Contribution Snake"
+/>
 
 </div>
 
