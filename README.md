@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./assets/github-banner.svg" width="100%" alt="Muhammad Junaid - Data Analyst and Data Science Graduate" />
+</div>
 
 <div align="center">
 
